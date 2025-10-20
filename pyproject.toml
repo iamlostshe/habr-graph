@@ -1,0 +1,14 @@
+[project]
+name = "habr-graph"
+version = "0.1.0"
+description = "Что если представить habr в виде obsidian-графа"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = [
+    "RUF001", "RUF002", "RUF003",
+    "D100", "D103"
+]
