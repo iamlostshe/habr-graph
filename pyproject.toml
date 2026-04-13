@@ -5,7 +5,7 @@ description = "Что если представить habr в виде obsidian-
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "aiohttp>=3.13.1",
+    "aiohttp>=3.13.5",
     "beautifulsoup4>=4.14.2",
     "html-to-markdown>=2.3.4",
     "loguru>=0.7.3",
